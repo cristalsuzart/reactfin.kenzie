@@ -1,0 +1,19 @@
+@use "../../styles/variables" as v;
+
+.header {
+  background-color: #fff;
+  padding: 24px;
+  border-bottom: 1px solid v.$grey-2;
+}
+
+.header__logo {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-size: 38px;
+  font-weight: 800;
+  color: v.$grey-4;
+}
+
+.header__logo-highlight {
+  color: v.$color-primary;
+}

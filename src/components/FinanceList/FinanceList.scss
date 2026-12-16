@@ -1,0 +1,26 @@
+@use "../../styles/variables" as v;
+
+.finance-list {
+  flex: 2 1 480px;
+  background-color: #fff;
+  border-radius: v.$radius;
+  padding: 24px;
+}
+
+.finance-list__title {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 800;
+  color: v.$grey-4;
+}
+
+.finance-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.finance-list__empty {
+  font-size: 14px;
+  color: v.$grey-3;
+}

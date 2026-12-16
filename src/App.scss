@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.app__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.app__column {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}

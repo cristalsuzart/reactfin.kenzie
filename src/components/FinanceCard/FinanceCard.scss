@@ -1,0 +1,71 @@
+@use "../../styles/variables" as v;
+
+.finance-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  background-color: v.$grey-1;
+  border-left: 4px solid transparent;
+  border-radius: v.$radius;
+}
+
+.finance-card--entrada {
+  border-left-color: v.$color-secondary;
+}
+
+.finance-card--despesa {
+  border-left-color: v.$color-primary;
+}
+
+.finance-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.finance-card__description {
+  font-size: 16px;
+  color: v.$grey-4;
+}
+
+.finance-card__type {
+  font-size: 12px;
+  color: v.$grey-3;
+}
+
+.finance-card__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.finance-card__value {
+  font-size: 16px;
+  font-weight: 700;
+  color: v.$grey-4;
+}
+
+.finance-card--entrada .finance-card__value {
+  color: v.$color-secondary;
+}
+
+.finance-card--despesa .finance-card__value {
+  color: v.$color-primary;
+}
+
+.finance-card__delete {
+  padding: 6px 12px;
+  border-radius: v.$radius;
+  background-color: v.$grey-2;
+  color: v.$grey-4;
+  font-size: 12px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background-color: v.$grey-3;
+    color: #fff;
+  }
+}
